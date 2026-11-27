@@ -1,0 +1,13 @@
+Debug/
+Release/
+build/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.launch
+.metadata/
+network_config.h
+.env
+*.pem
